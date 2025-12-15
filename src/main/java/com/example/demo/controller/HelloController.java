@@ -8,7 +8,7 @@ public class HelloController {
 
     @GetMapping("/")
     public String home() {
-        return "Spring Boot is running successfully 🚀";
+        return "Spring Boot is running successfully";
     }
 
     @GetMapping("/health")
